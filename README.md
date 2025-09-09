@@ -1,5 +1,8 @@
 # 🎶 Moodio: AI-Powered Song Recommender
 
+<img width="1378" height="762" alt="Screenshot 2025-09-09 at 7 56 56 AM" src="https://github.com/user-attachments/assets/50bbc4a3-48fd-421f-aedc-a33522dfdef9" />
+
+
 Upload a **photo** + add a short **vibe prompt** → get a song recommendation.  
 Moodio uses **CLIP embeddings** to understand the “mood” of an image and matches it with songs from a curated dataset (currently ~500 Pop & Hip-Hop tracks).
 
